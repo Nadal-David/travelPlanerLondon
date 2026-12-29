@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1100" viewBox="0 0 900 1100">
+  <defs>
+    <pattern id="grain" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".6" fill="#fff" opacity=".055"/></pattern>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#234858"/><stop offset="1" stop-color="#819597"/></linearGradient>
+    <linearGradient id="river" x2="0" y2="1"><stop stop-color="#355d69"/><stop offset="1" stop-color="#193d4a"/></linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h900v1100H0z"/>
+  <circle cx="665" cy="226" r="110" fill="#ebc894"/>
+  <path d="M0 605V490h35v-45h30v45h40v65h70v-90h50v140M650 605V475h60v-70l35-55 35 55v170h35v-80h85v110" fill="#355763"/>
+  <path d="M0 650h900v450H0z" fill="url(#river)"/>
+  <path d="M0 626h900v32H0z" fill="#d3b88a"/>
+  <path d="M0 649h900" stroke="#122f3a" stroke-width="12"/>
+  <g fill="none" stroke="#7caaa8" stroke-width="10"><path d="M-30 590Q150 560 262 382M325 382Q450 630 576 382M640 382Q755 560 930 590"/></g>
+  <g stroke="#adc1b4" stroke-width="2" opacity=".8"><path d="M30 580v46m40-58v58m40-72v72m40-97v97m40-129v129m40-181v181m120-205v205m35-137v137m35-101v101m35-78v78m35-68v68m35-76v76m35-100v100m35-138v138m120-184v184m35-137v137m35-104v104m35-79v79m35-59v59m35-46v46"/></g>
+  <g fill="#d0c0a3" stroke="#264754" stroke-width="3">
+    <path d="M240 677V340h20v-60l33-55 33 55v60h20v337h-42V566h-22v111z"/>
+    <path d="M552 677V340h20v-60l33-55 33 55v60h20v337h-42V566h-22v111z"/>
+    <path d="M240 340h106v28H240zM552 340h106v28H552zM240 476h106v20H240zM552 476h106v20H552z" fill="#b1a68e"/>
+    <path d="M234 340v-28h18v28m76 0v-28h18v28M546 340v-28h18v28m76 0v-28h18v28"/>
+  </g>
+  <g fill="#264754"><path d="M280 389h24v55h-24zM592 389h24v55h-24zM280 296h24v34h-24zM592 296h24v34h-24z"/><path d="M334 405h230v20H334z" fill="#7caaa8"/></g>
+  <path d="M293 225v-35m312 35v-35" stroke="#c6b99b" stroke-width="3"/>
+  <path d="M293 190h29l-10 10h-19M605 190h29l-10 10h-19" fill="#a93d41"/>
+  <g stroke="#c3c4a8" fill="none" opacity=".35"><path d="M180 704h210m143 10h184M221 739h113m238 15h138M190 787h200m136 24h220M146 853h310m99 15h140M70 953h270m148 17h330" stroke-width="3"/></g>
+  <path d="M0 1010Q200 965 390 1025T900 1000v100H0z" fill="#173541"/>
+  <path fill="url(#grain)" d="M0 0h900v1100H0z"/>
+</svg>

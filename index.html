@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1" name="viewport"/>
+    <meta content="#f4eee5" name="theme-color"/>
+    <title>
+      Londres · Notes de voyage
+    </title>
+    <link href="assets/styles.css" rel="stylesheet"/>
+    <script defer="" src="assets/data.js">
+    </script>
+    <script defer="" src="assets/photos.js">
+    </script>
+    <script defer="" src="assets/journeys.js">
+    </script>
+    <script defer="" src="assets/app.js">
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#programme">
+      Aller au programme
+    </a>
+    <header class="trip-header wrap" id="top">
+      <div>
+        <h1>
+          Londres
+          <span>
+            2027
+          </span>
+        </h1>
+        <p>
+          30 déc. 2026 – 3 janv. 2027
+        </p>
+      </div>
+      <button aria-label="Imprimer les notes ou enregistrer en PDF" class="print" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z"/><path d="M16 11h1"/></svg>
+        <span class="print-label">Imprimer / PDF</span>
+        <span class="print-short" aria-hidden="true">PDF</span>
+      </button>
+    </header>
+    <nav aria-label="Navigation" class="nav">
+      <div class="wrap">
+        <a aria-current="location" class="active" href="#programme">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="17" rx="2"/><path d="M8 2v4m8-4v4M4 10h16M8 14h2m4 0h2m-8 3h2"/></svg><span>Programme</span>
+        </a>
+        <a href="#pratique">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v.1"/></svg><span>Infos</span>
+        </a>
+        <a href="#checklist">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="17" rx="2"/><path d="m8 13 3 3 5-6M9 2h6v4H9z"/></svg><span>À préparer</span>
+        </a>
+      </div>
+    </nav>
+    <main class="wrap">
+      <section aria-labelledby="programme-title" id="programme">
+        <div class="section-heading">
+          <h2 id="programme-title">
+            Programme
+          </h2>
+          <span class="section-note">
+            Horaires réservés indiqués en vert
+          </span>
+        </div>
+        <div class="day-picker">
+          <div aria-label="Jour du voyage" class="tabs" role="tablist">
+          </div>
+          <details class="step-jump" id="stepJump">
+            <summary id="jumpTrigger">
+              <svg class="jump-symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="5" cy="6" r="1"/><circle cx="5" cy="12" r="1"/><circle cx="5" cy="18" r="1"/><path d="M10 6h10M10 12h10M10 18h10"/></svg>
+              <span>Accès rapide</span>
+              <svg class="jump-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+            </summary>
+            <div class="jump-panel">
+              <div class="jump-panel-header">
+                <span id="jumpDate"></span>
+                <button class="jump-close" id="jumpClose" type="button" aria-label="Fermer l’accès rapide"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg></button>
+              </div>
+              <nav class="jump-items" id="jumpItems" aria-label="Étapes de la journée"></nav>
+            </div>
+          </details>
+        </div>
+        <div id="days">
+        </div>
+        <noscript>
+          <p>
+            Activer JavaScript pour afficher les journées et la checklist.
+          </p>
+        </noscript>
+      </section>
+      <section id="pratique">
+        <h2>
+          Infos pratiques
+        </h2>
+        <div class="grid">
+          <article class="card money">
+            <strong>
+              £8.90
+            </strong>
+            <h3>
+              Plafond transports · zones 1–2
+            </h3>
+            <p>
+              Zones 1–2, plafond journalier même avec 15 trajets éligibles. Pas
+              de pass à acheter. £35,60 maximum pour quatre jours/personne, soit
+              £71,20 pour deux (hors autocar). Jour TfL : 04:30 à 04:29.
+            </p>
+            <a class="link" href="https://tfl.gov.uk/how-to-pay/pay-as-you-go/fare-capping">
+              Tarifs TfL
+            </a>
+          </article>
+          <article class="card">
+            <h3>
+              Une carte chacun
+            </h3>
+            <p>
+              La même carte physique ne valide pas deux voyageurs. Possibilité
+              d’utiliser la carte physique pour l’un et Apple Pay sur le téléphone
+              de l’autre, même compte bancaire. Garder le même support toute la
+              journée. Métro et DLR : valider à l’entrée ET à la sortie ; bus
+              urbain : entrée seulement.
+            </p>
+          </article>
+          <article class="card">
+            <h3>
+              Crédit Agricole
+            </h3>
+            <p>
+              Pour l’offre Premium Toulouse 31, paiements/retraits en devises
+              gratuits et illimités pour les 18–30 ans (hors frais d’ATM tiers).
+              Contrat à vérifier : une Visa Premier seule peut avoir des
+              frais. Toujours choisir GBP au terminal.
+            </p>
+            <a class="link" href="https://www.credit-agricole.fr/content/dam/assetsca/cr831/npc/documents/tarifs/2026/Plaquette%20Conditions%20tarifaires_PARTBP2026VF%203.pdf#page=17">
+              Conditions tarifaires CA
+            </a>
+          </article>
+          <article class="card">
+            <h3>
+              Bouygues au Royaume-Uni
+            </h3>
+            <p>
+              Le Royaume-Uni est inclus dans la zone Europe Bouygues pour les
+              offres concernées. Vérifier l’enveloppe data dans l’application et
+              activer l’itinérance ; inutile de prendre une eSIM si le
+              forfait couvre le séjour.
+            </p>
+            <a class="link" href="https://www.bouyguestelecom.fr/static/cms/tarifs/gdt_gp_nov_091126_p11_v3-BM-Accessible-v1.1.pdf">
+              Conditions Bouygues
+            </a>
+          </article>
+        </div>
+        <p class="sources">
+          Météo consultée le 29 décembre : temps frais, risque d’averses,
+          surtout vendredi et samedi. Prévisions susceptibles d’évoluer.
+          <a href="https://www.metoffice.gov.uk/weather/forecast/gcpvj0v07">
+            Voir la météo en direct
+          </a>
+          .
+        </p>
+      </section>
+      <section id="checklist">
+        <div class="checklist-heading">
+          <h2>
+            À préparer
+          </h2>
+        </div>
+        <div class="card">
+          <div class="control">
+            <span aria-live="polite" id="progressLabel">
+            </span>
+            <button class="toggle" id="reset">
+              Réinitialiser
+            </button>
+          </div>
+          <progress id="progress" max="8" value="0">
+          </progress>
+          <div id="checklistItems">
+          </div>
+          <small>
+            Coches enregistrées sur cet appareil.
+          </small>
+        </div>
+      </section>
+      <section class="useful-links" id="liens">
+        <h2>
+          Liens utiles
+        </h2>
+        <p>
+          <a href="https://www.nationalexpress.com/en/travelling-with-us/multi-location-stops">
+            National Express : arrêts
+          </a>
+          ·
+          <a href="https://londonparade.com/parade-location-timing/">
+            Parade du Nouvel An
+          </a>
+          ·
+          <a href="https://hydeparkwinterwonderland.com/tickets-guide/">
+            Winter Wonderland
+          </a>
+          ·
+          <a href="https://uk.blochworld.com/pages/bloch-stores">
+            Bloch
+          </a>
+          ·
+          <a href="https://harrypottershop.co.uk/pages/harry-potter-shop-oxford-street">
+            Harry Potter Shop
+          </a>
+          ·
+          <a href="https://www.royalparks.org.uk/visit/parks/regents-park-primrose-hill/primrose-hill">
+            Primrose Hill
+          </a>
+          ·
+          <a href="https://camdenmarket.com/visit-us">
+            Camden Market
+          </a>
+          .
+        </p>
+        <p>
+          Notes du 29 décembre 2026. Horaires exceptionnels et transports à revérifier avant de partir.
+        </p>
+      </section>
+    </main>
+    <footer class="wrap">
+      <a href="#top">
+        Haut de page
+      </a>
+    </footer>
+  </body>
+</html>
